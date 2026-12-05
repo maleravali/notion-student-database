@@ -43,8 +43,8 @@ This workspace centralizes student information and feedback collection in Notion
 
 | Field Name | Type | Description |
 | :--- | :--- | :--- |
-| **Student Name** | Title / Text | Full name of the student |
-| **Roll No** | Text / Number | Unique student roll number |
+| **Student Name** | Title / Text | Full name Male Ravali the student |
+| **Roll No** | Text / Number | Unique student roll number 261FB04052 |
 | **Feedback** | Text | Student feedback submission |
 | **Analysis Metrics** | Formula / Rollup | Derived insights from student records |
 
